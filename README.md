@@ -4,7 +4,7 @@
 -  I’m looking to collaborate on Software development and Business research.
 -  You can reach me via Linkedin https://www.linkedin.com/in/bruh-tesheme-6694aa31a/
 -             Phone Number: +251972140562
--             Email: Bruhtesheme@gmail.com
+-             Email: bruh.tesheme@gmail.com
 
 
 <!---
